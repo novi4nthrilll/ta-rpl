@@ -1,0 +1,81 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.sqlite
+*.db
+backend/database/database.sqlite
+
+# Cache
+backend/bootstrap/cache/*
+!backend/bootstrap/cache/.gitignore
+backend/storage/framework/cache/*
+!backend/storage/framework/cache/.gitignore
+backend/storage/framework/sessions/*
+!backend/storage/framework/sessions/.gitignore
+backend/storage/framework/views/*
+!backend/storage/framework/views/.gitignore
+backend/storage/logs/*
+!backend/storage/logs/.gitignore
+
+# Composer
+composer.phar
+composer.lock
+
+# NPM
+package-lock.json
+bun.lock
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*.old
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Zip files
+*.zip
+
+# Test files
+error.txt
+error_output.txt
+
+# WhatsApp auth
+whatekster/auth/
+
+# Telescope
+backend/storage/telescope/
+
+# Laravel Mix
+backend/public/hot
+backend/public/storage
+backend/public/mix-manifest.json
+
+# Vite
+backend/public/build/
